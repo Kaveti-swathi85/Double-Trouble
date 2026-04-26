@@ -1,0 +1,10 @@
+Double Trouble - CTF Challenge
+
+Encoded String:
+VTJGc2RHVmtYMStkR0Z6ZEhKcGJtY3VZMjl0TDJGMFlTNWpiMjB2Y0hKdmRHOXNiM2N1WTI5dEwybHpMbkJvY0M1amIyMHZjM1J5YVc1bkx6RXhNREF6T0RjeE5qRXlNVEV3T0RVeU1Eaz0=
+
+Objective:
+Decode the string correctly to find the hidden message.
+
+Flag format:
+flag{your_answer_here}
